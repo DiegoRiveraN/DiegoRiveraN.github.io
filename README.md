@@ -17,39 +17,32 @@ Me enfoco en:
 
 ## 📂 Proyectos
 
-### 1️⃣ Proyecto Sprint 7 – Análisis Exploratorio en Python  
-🔗 https://github.com/DiegoRiveraN/Proyecto-Sprint-7  
+### 1️⃣ Proyecto Sprint 7 – Aplicación web de análisis exploratorio
 
-**Contexto:**  
-Análisis de datos para identificar patrones relevantes en el dataset.
+🔗 Repositorio: https://github.com/DiegoRiveraN/Proyecto-Sprint-7
 
-**Análisis realizado:**  
-- Limpieza y preparación de datos  
-- Agrupaciones y segmentación  
-- Visualización  
-- Pruebas de hipótesis  
+🌐 Aplicación en vivo: https://proyecto-sprint-7-f7wm.onrender.com/
 
-**Conclusiones:**  
-Se identificaron patrones clave que permiten comprender el comportamiento del mercado y apoyar la toma de decisiones.
+**Contexto**
+Desarrollo de una aplicación web interactiva para explorar un dataset de anuncios de venta de vehículos en EE. UU.
 
----
+**Análisis realizado:**
 
-### 2️⃣ Proyecto SQL – Consultas y análisis relacional  
-🔗 https://github.com/DiegoRiveraN/tripleten_sprin7  
+- Limpieza y exploración del dataset con Pandas
 
-**Contexto:**  
-Trabajo con base de datos relacional para extraer información estratégica.
+- Análisis estadístico descriptivo
 
-**Análisis realizado:**  
-- JOINs  
-- Subconsultas  
-- GROUP BY y HAVING  
-- Funciones agregadas  
+- Histogramas interactivos
 
-**Conclusiones:**  
-Las consultas permitieron identificar métricas relevantes y relaciones entre tablas.
+- Gráfico de dispersión (precio vs kilometraje)
 
----
+- Visualización dinámica con Plotly
+
+**Tecnologías**
+Python, Pandas, Plotly Express, Streamlit
+
+**Conclusión**
+La aplicación permite analizar de forma visual la relación entre variables clave como precio y kilometraje, facilitando la identificación de patrones en el mercado de vehículos usados.
 
 ## 📩 Contacto
 
